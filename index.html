@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayEasy</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+/* Dark theme accent for primary button */
+.button-primary { @apply bg-indigo-600 text-white font-semibold py-2 px-4 rounded hover:bg-indigo-700 transition; }
+</style>
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans"> 
+  <!-- Hero Section -->
+  <section class="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-indigo-800 via-gray-900 to-indigo-700 text-center px-4" id="hero">
+    <h1 class="text-5xl font-extrabold mb-4">PayEasy</h1>
+    <p class="text-xl mb-8">Simplify payments across Nigeria with speed, security, and ease.</p>
+    <a href="#pricing" class="button-primary">Get Started</a>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-16 bg-gray-800" id="features">
+    <div class="max-w-6xl mx-auto px-4 text-center mb-12">
+      <h2 class="text-3xl font-semibold mb-4">Features</h2>
+      <p class="text-lg">All features designed to make payments seamless for businesses and users.</p>
+    </div>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+      <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Instant Transfers</h3>
+        <p>Send money instantly across any network with low fees.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Secure Payments</h3>
+        <p>Advanced encryption and fraud detection for peace of mind.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Multi‑Currency Support</h3>
+        <p>Receive and send Naira, USD, and other currencies easily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-16 bg-gray-900" id="pricing">
+    <div class="max-w-6xl mx-auto text-center mb-12 px-4">
+      <h2 class="text-3xl font-semibold mb-4">Pricing Plans</h2>
+      <p class="text-lg">Choose a plan that fits your needs.</p>
+    </div>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+      <div class="bg-gray-800 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-4">Starter</h3>
+        <p class="text-4xl font-bold mb-4">₦0</p>
+        <ul class="text-left mb-6">
+          <li>✔ 1,000 transactions/month</li>
+          <li>✔ Basic support</li>
+        </ul>
+        <a href="#" class="button-primary">Choose</a>
+      </div>
+      <div class="bg-indigo-700 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-4">Pro</h3>
+        <p class="text-4xl font-bold mb-4">₦29,900</p>
+        <ul class="text-left mb-6">
+          <li>✔ Unlimited transactions</li>
+          <li>✔ Advanced analytics</li>
+          <li>✔ Priority support</li>
+        </ul>
+        <a href="#" class="button-primary">Choose</a>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-4">Enterprise</h3>
+        <p class="text-4xl font-bold mb-4">Contact us</p>
+        <ul class="text-left mb-6">
+          <li>✔ Custom solutions</li>
+          <li>✔ Dedicated account manager</li>
+          <li>✔ SLAs & compliance</li>
+        </ul>
+        <a href="#" class="button-primary">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA Section -->
+  <section class="py-12 bg-indigo-600 text-white text-center" id="cta">
+    <h2 class="text-2xl font-semibold mb-4">Ready to simplify payments?</h2>
+    <a href="#hero" class="button-primary text-white">Start Your Journey</a>
+  </section>
+
+</body>
+</html>
